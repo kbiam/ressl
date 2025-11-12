@@ -1,0 +1,66 @@
+.file-viewer {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  max-height: 50vh;
+}
+
+.file-viewer.empty {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.file-viewer .empty-state {
+  text-align: center;
+  color: #a3a3a3;
+  font-size: 0.875rem;
+}
+
+.file-viewer-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid #e5e5e5;
+  background: #fafafa;
+}
+
+.file-name {
+  font-weight: 600;
+  color: #1a1a1a;
+  font-size: 0.875rem;
+}
+
+.file-path {
+  font-size: 0.75rem;
+  color: #a3a3a3;
+  margin-left: 1rem;
+  font-weight: 400;
+}
+
+.file-viewer-content {
+  flex: 1;
+  overflow: auto;
+  padding: 1.5rem;
+  background: #ffffff;
+}
+
+.file-viewer-content pre {
+  margin: 0;
+  font-family: 'SF Mono', 'Monaco', 'Menlo', 'Consolas', 'Ubuntu Mono', monospace;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: #1a1a1a;
+}
+
+.file-viewer-content code {
+  display: block;
+}
+
+.loading {
+  text-align: center;
+  color: #a3a3a3;
+  padding: 2rem;
+  font-size: 0.875rem;
+}

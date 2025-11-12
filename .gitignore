@@ -1,0 +1,40 @@
+# Node modules
+**/node_modules/
+
+# Environment files
+**/.env
+**/.env.local
+**/.env.example
+
+# Build output
+**/dist/
+**/build/
+
+# Logs
+**/npm-debug.log*
+**/yarn-debug.log*
+**/yarn-error.log*
+**/pnpm-debug.log*
+**/logs/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Uploads & temp files
+backend/uploads/
+tmp/
+temp/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Cache
+**/.cache/
+**/.next/
+**/.turbo/
+
+# Lock files (optional, if you want to ignore them)
+# package-lock.json
+# yarn.lock
